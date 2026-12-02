@@ -1,0 +1,10 @@
+{
+  "note": "Từ thu6 (tốt nhất), lặp ảnh thật 3 lần như thu7 vì tăng tỉ lệ ảnh thật đã giúp thu4 thêm 3 điểm.",
+  "real": 3,
+  "synth": {"count": 100},
+  "augment": {"fliplr": 0.5, "hsv_h": 0.015, "hsv_s": 0.5, "hsv_v": 0.4, "translate": 0.1, "scale": 0.3},
+  "offline": {"copies": 2, "apply_to": "real", "paste_car": 4, "paste_person": 2},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

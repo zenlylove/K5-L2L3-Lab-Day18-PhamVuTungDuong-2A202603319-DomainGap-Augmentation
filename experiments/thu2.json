@@ -1,0 +1,10 @@
+{
+  "note": "Giảm còn 100 ảnh mô phỏng: ảnh thật chiếm tỉ lệ lớn hơn nên model ít bị kéo về miền synthetic.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
